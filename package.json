@@ -1,14 +1,14 @@
 {
-  "name": "online-shopping-website",
+  "name": "professor-ff-bot-website",
   "version": "1.0.0",
   "private": true,
-  "description": "Beginner-friendly online shop starter for Railway",
+  "description": "Responsive animated landing page for Professor Free Fire Bot",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=18"
   },
   "dependencies": {
     "express": "^4.21.2"
