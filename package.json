@@ -1,0 +1,16 @@
+{
+  "name": "online-shopping-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beginner-friendly online shop starter for Railway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
